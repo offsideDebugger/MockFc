@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+public/pdf.worker.min.mjs
+public/pdfjs
+public/fonts
+public/tesseract
+public/tessdata
+test-results
+playwright-report
